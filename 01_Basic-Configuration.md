@@ -30,7 +30,7 @@ content types are meant to represent textual content.
 
 `server.ssl.key-store-password` the password of the key-store 
 
-See [Fine tuning](06_fine_tuning.md) for more settings.
+See [Fine tuning](https://github.com/apifortress/Bloodhound/wiki/05_Fine-Tuning) for more settings.
 
 ### ehcache.xml
 
@@ -96,7 +96,7 @@ not in use)
 `factor` is a multiplier that depends on the server Bloodhound is operating on and it works like this
 `factor*cpu=n_of_threads`. A way to make the system more adaptive to the context.
 
-Check out the [Fine Tuning Guide](06_fine_tuning.md) for further readings on this topic.
+Check out the [Fine Tuning Guide](https://github.com/apifortress/Bloodhound/wiki/05_Fine-Tuning) for further readings on this topic.
 
 ### backends.yml
 
@@ -154,8 +154,8 @@ The meta variables can be retrieved in `evaluated` fields by using the following
 #msg.meta().get('special_var').get()
 ```
 
-Furthermore, a load balancing functionality is available. Please refer to the [load balancing guide](05_load_balancing.md). 
+Furthermore, a load balancing functionality is available. Please refer to the [load balancing guide](https://github.com/apifortress/Bloodhound/wiki/04_Load-Balancing). 
 
 ## Flows
 
-Flows are discussed in the [Flows guide](03_flows.md)
+Flows are discussed in the [Flows guide](https://github.com/apifortress/Bloodhound/wiki/02_Flows)
