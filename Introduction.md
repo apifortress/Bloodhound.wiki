@@ -1,5 +1,7 @@
 # Bloodhound
 
+Welcome to the Bloodhound Wiki!
+
 Bloodhound is an HTTP API Microgateway that acts are a reverse proxy.
 
 The pillars of the project are:
