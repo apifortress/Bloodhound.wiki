@@ -61,7 +61,7 @@ needs to appear here.
 A typical implementer is configured like this:
 ```yaml
   - id: request
-    class: com.apifortress.Bloodhound.actors.proxy.RequestActor
+    class: com.apifortress.afthem.actors.proxy.RequestActor
     type: proxy
     instances: 2
 ```
